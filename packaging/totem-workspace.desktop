@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=TOTEM
+GenericName=Personal Workspace
+Comment=Local-first notes, tasks, projects and journal
+Exec=totem %U
+Icon=totem-workspace
+Terminal=false
+Categories=Office;Qt;
+Keywords=notes;tasks;todo;journal;knowledge;projects;workspace;
+StartupNotify=true
+StartupWMClass=totem-workspace
